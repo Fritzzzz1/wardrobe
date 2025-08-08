@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g>
+    <g id="body" fill="#ffffff">
+      <rect x="4" y="4" width="40" height="40" rx="6" />
+    </g>
+    <g id="shading" opacity="0.25">
+      <rect x="4" y="4" width="40" height="40" rx="6" fill="url(#shade)" />
+    </g>
+    <g id="outline" fill="none" stroke="#6B4E2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <rect x="4" y="4" width="40" height="40" rx="6" />
+    </g>
+  </g>
+</svg>
+
+

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="144" viewBox="0 0 96 144">
+  <!-- Base filled white so Pixi tint works well -->
+  <defs>
+    <clipPath id="inset">
+      <rect x="0" y="0" width="96" height="144" rx="10" ry="10" />
+    </clipPath>
+    <!-- subtle vertical shading gradient -->
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.00" />
+    </linearGradient>
+    <!-- diagonal green pattern -->
+    <pattern id="diag" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <rect x="0" y="0" width="4" height="8" fill="#22c55e" />
+    </pattern>
+  </defs>
+  <g clip-path="url(#inset)">
+    <!-- BELT GROUP (darker) -->
+    <g id="belt" fill="#2f2f2f">
+      <!-- waistband/top area -->
+      <rect x="10" y="8" width="76" height="18" rx="6" />
+      <!-- belt loops/hints -->
+      <rect x="22" y="8" width="6" height="10" rx="2" />
+      <rect x="44" y="8" width="6" height="10" rx="2" />
+      <rect x="66" y="8" width="6" height="10" rx="2" />
+      <!-- buckle hint -->
+      <rect x="40" y="14" width="16" height="8" rx="2" fill="#4a4a4a" />
+    </g>
+
+    <!-- BODY GROUP (lighter brown) -->
+    <g id="body" fill="#E6D0B3">
+      <!-- legs -->
+      <rect x="10" y="28" width="34" height="106" rx="8" />
+      <rect x="52" y="28" width="34" height="106" rx="8" />
+      <!-- crotch seam curve -->
+      <path d="M44,62 C48,66 48,72 48,78 C48,72 48,66 52,62" />
+    </g>
+
+    <!-- Green diagonal pattern overlay on each leg -->
+    <g id="pattern" opacity="0.25">
+      <rect x="10" y="28" width="34" height="106" rx="8" fill="url(#diag)" />
+      <rect x="52" y="28" width="34" height="106" rx="8" fill="url(#diag)" />
+    </g>
+
+    <!-- seam accent (subtle) -->
+    <g stroke="#c7d2e7" stroke-width="2" fill="none">
+      <path d="M47,28 L47,88" />
+    </g>
+
+    <!-- Inner shading for hand-drawn depth -->
+    <g opacity="0.25">
+      <rect x="10" y="28" width="34" height="106" rx="8" fill="url(#shade)" />
+      <rect x="52" y="28" width="34" height="106" rx="8" fill="url(#shade)" />
+    </g>
+
+    <!-- Hand-drawn style outlines -->
+    <g fill="none" stroke="#6B4E2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.85">
+      <rect x="10" y="28" width="34" height="106" rx="8" />
+      <rect x="52" y="28" width="34" height="106" rx="8" />
+      <rect x="10" y="8" width="76" height="18" rx="6" />
+      <path d="M44,62 C48,66 48,72 48,78 C48,72 48,66 52,62" />
+    </g>
+  </g>
+</svg>
+
+

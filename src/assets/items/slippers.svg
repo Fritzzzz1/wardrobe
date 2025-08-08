@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="96" viewBox="0 0 48 96">
+  <defs>
+    <clipPath id="inset">
+      <rect x="0" y="0" width="48" height="96" rx="10" ry="10" />
+    </clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#inset)">
+    <!-- body (white for tint) -->
+    <g id="body" fill="#ffffff">
+      <!-- top slipper (toe pointing down) -->
+      <path d="M8,14 C10,10 18,8 24,10 C30,12 34,18 34,26 C34,34 30,38 22,40 C14,42 8,36 8,28 Z" />
+      <!-- bottom slipper (parallel, toe pointing down) -->
+      <path d="M8,58 C10,54 18,52 24,54 C30,56 34,62 34,70 C34,78 30,82 22,84 C14,86 8,80 8,72 Z" />
+    </g>
+
+    <!-- ribbon accent (not tinted) -->
+    <g id="belt" fill="#d14f7a" opacity="0.9">
+      <path d="M10,24 C14,22 18,22 26,24" />
+      <path d="M10,68 C14,66 18,66 26,68" />
+    </g>
+
+    <!-- shading -->
+    <g id="shading" opacity="0.25">
+      <rect x="6" y="10" width="36" height="30" rx="12" fill="url(#shade)" />
+      <rect x="6" y="54" width="36" height="30" rx="12" fill="url(#shade)" />
+    </g>
+
+    <!-- outline -->
+    <g id="outline" fill="none" stroke="#6B4E2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <path d="M8,14 C10,10 18,8 24,10 C30,12 34,18 34,26 C34,34 30,38 22,40 C14,42 8,36 8,28 Z" />
+      <path d="M8,58 C10,54 18,52 24,54 C30,56 34,62 34,70 C34,78 30,82 22,84 C14,86 8,80 8,72 Z" />
+      <path d="M10,24 C14,22 18,22 26,24" />
+      <path d="M10,68 C14,66 18,66 26,68" />
+    </g>
+  </g>
+</svg>
+
+

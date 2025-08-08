@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="144" viewBox="0 0 96 144">
+  <defs>
+    <clipPath id="inset">
+      <rect x="0" y="0" width="96" height="144" rx="10" ry="10" />
+    </clipPath>
+    <linearGradient id="shade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#000" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#inset)">
+    <!-- collar/band (not tinted) -->
+    <g id="belt" fill="#2f2f2f" opacity="0.9">
+      <rect x="32" y="10" width="32" height="10" rx="4" />
+    </g>
+
+    <!-- body (white for clean tint) -->
+    <g id="body" fill="#ffffff">
+      <!-- torso enlarged -->
+      <rect x="12" y="18" width="72" height="108" rx="12" />
+      <!-- sleeves enlarged -->
+      <path d="M12,24 L0,48 L14,56 L26,34 Z" />
+      <path d="M84,24 L96,48 L82,56 L70,34 Z" />
+    </g>
+
+    <!-- shading -->
+    <g id="shading" opacity="0.25">
+      <rect x="12" y="18" width="72" height="108" rx="12" fill="url(#shade)" />
+    </g>
+
+    <!-- outline -->
+    <g id="outline" fill="none" stroke="#6B4E2E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+      <rect x="12" y="18" width="72" height="108" rx="12" />
+      <path d="M12,24 L0,48 L14,56 L26,34 Z" />
+      <path d="M84,24 L96,48 L82,56 L70,34 Z" />
+      <rect x="32" y="10" width="32" height="10" rx="4" />
+    </g>
+  </g>
+</svg>
+
+
